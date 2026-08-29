@@ -1,0 +1,7 @@
+{
+  "name": "Trợ Lý Thiết Kế Đề Kiểm Tra Môn Tiếng Anh",
+  "description": "Hệ thống hỗ trợ giáo viên xây dựng Ma trận, Bản đặc tả và Đề kiểm tra định kỳ môn Tiếng Anh THCS theo Chương trình GDPT 2018 và cấu trúc định dạng chuẩn của Bộ GD&ĐT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
