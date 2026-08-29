@@ -37,16 +37,17 @@ export const QRCodeModal: React.FC<QRCodeModalProps> = ({
   const [preset, setPreset] = useState<QRPresetType>('listening_audio');
   
   // Custom links and content
-  const currentUrl = typeof window !== 'undefined' ? window.location.href : 'https://edumatrix.edu.vn';
-  const [customUrl, setCustomUrl] = useState<string>(currentUrl);
+  const defaultAppUrl = 'https://aistudio.google.com/apps/7fb88d42-e187-4ce1-bae5-0df05f811454?project=gen-lang-client-0633645498&showAssistant=true&showPreview=true';
+  const currentUrl = typeof window !== 'undefined' && window.location.href.startsWith('http') ? window.location.href : defaultAppUrl;
+  const [customUrl, setCustomUrl] = useState<string>(defaultAppUrl);
   const [audioUrl, setAudioUrl] = useState<string>(
     'https://drive.google.com/drive/folders/tieng-anh-6-listening-tracks'
   );
   const [answerUrl, setAnswerUrl] = useState<string>(
-    `${currentUrl}#answers`
+    `${defaultAppUrl}#answers`
   );
   const [customNote, setCustomNote] = useState<string>(
-    `QUÉT MÃ QR ĐỂ NGHE BÀI THI LISTENING (TIẾNG ANH ${exam.grade} - MÃ ĐỀ ${exam.examCode})`
+    `QUÉT MÃ QR ĐỂ MỞ ỨNG DỤNG MA TRẬN & ĐỀ THI TIẾNG ANH ${exam.grade}`
   );
 
   // Styling options
